@@ -1,0 +1,92 @@
+.shopcategory-banner {
+  display: block;
+  margin: 30px auto;
+  width: 82%;
+  max-width: 100%;
+}
+
+.shopcategory-indexSort {
+  display: flex;
+  margin: 0px 170px;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+}
+
+.shopcategory-sort {
+  padding: 10px 20px;
+  border-radius: 40px;
+  border: 1px solid #888;
+  cursor: pointer;
+}
+
+.shopcategory-indexSort p span {
+  font-weight: 600;
+}
+
+.shopcategory-products {
+  margin: 40px 170px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.shopcategory-loadmore {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 60px auto;
+  width: 250px;
+  height: 69px;
+  background: #ededed;
+  border-radius: 75px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.shopcategory-loadmore:hover {
+  background: #dcdcdc;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .shopcategory-indexSort {
+    margin: 0px 50px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .shopcategory-products {
+    margin: 20px 50px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .shopcategory-indexSort {
+    margin: 0px 20px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .shopcategory-products {
+    margin: 20px;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    justify-items: center;
+  }
+
+  .shopcategory-loadmore {
+    width: 180px;
+    height: 55px;
+    font-size: 16px;
+  }
+}
