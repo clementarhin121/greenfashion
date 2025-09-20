@@ -1,5 +1,5 @@
 import React from "react";
-import "./productdisplay.css";
+import "./ProductDisplay.css";
 
 const ProductDisplay = (props) => {
   const { product } = props;

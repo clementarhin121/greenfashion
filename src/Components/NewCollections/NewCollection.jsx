@@ -1,5 +1,5 @@
 import React from "react";
-import "./NewCOllections.css";
+import "./NewCollections.css";
 import Item from "../Items/Item";
 import new_collection from "../../assets/new_collection";
 
